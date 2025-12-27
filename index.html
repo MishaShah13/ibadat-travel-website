@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IBADAT - Umrah & Zayarat Group</title>
- <link rel="icon" href="https://i.pinimg.com/474x/a9/2a/b5/a92ab56a225cef3bf88e624df4bcf025.jpg" type="image/jpeg">
+    <link rel="icon" href="https://i.pinimg.com/474x/a9/2a/b5/a92ab56a225cef3bf88e624df4bcf025.jpg" type="image/jpeg">
 
 
     <style>
@@ -30,8 +31,14 @@
             width: 100%;
             top: 0;
             z-index: 1000;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
         }
+        .logo-img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
 
         nav {
             display: flex;
@@ -46,27 +53,6 @@
             display: flex;
             align-items: center;
             gap: 15px;
-        }
-
-        .logo-icon {
-            width: 50px;
-            height: 50px;
-            background: white;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 24px;
-            color: #1a365d;
-            font-weight: bold;
-            position: relative;
-        }
-
-        .logo-icon::before {
-            content: '✈';
-            font-size: 28px;
-            transform: rotate(-45deg);
-            display: block;
         }
 
         .logo h1 {
@@ -95,7 +81,7 @@
         }
 
         nav a:hover {
-            background: rgba(255,255,255,0.1);
+            background: rgba(255, 255, 255, 0.1);
             transform: translateY(-2px);
         }
 
@@ -132,19 +118,19 @@
         }
 
         .slide:nth-child(1) {
-            background-image: linear-gradient(rgba(26, 54, 93, 0.8), rgba(26, 54, 93, 0.8)), 
-                              url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1600');
+            background-image: linear-gradient(rgba(26, 54, 93, 0.8), rgba(26, 54, 93, 0.8)),
+                url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1600');
         }
 
         .slide:nth-child(2) {
-            background-image: linear-gradient(rgba(26, 54, 93, 0.8), rgba(26, 54, 93, 0.8)), 
-                              url('https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=1600');
+            background-image: linear-gradient(rgba(26, 54, 93, 0.8), rgba(26, 54, 93, 0.8)),
+                url('https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=1600');
         }
 
-   .slide:nth-child(3) {
-    background-image: linear-gradient(rgba(26, 54, 93, 0.8), rgba(26, 54, 93, 0.8)), 
-                      url('https://images.unsplash.com/flagged/photo-1555685460-1d9cf532761b?q=80&w=1373&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
-}
+        .slide:nth-child(3) {
+            background-image: linear-gradient(rgba(26, 54, 93, 0.8), rgba(26, 54, 93, 0.8)),
+                url('https://images.unsplash.com/flagged/photo-1555685460-1d9cf532761b?q=80&w=1373&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+        }
 
 
 
@@ -229,7 +215,7 @@
             padding: 3rem;
             text-align: center;
             color: white;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
         }
 
         .about-image-icon {
@@ -265,14 +251,14 @@
             background: white;
             padding: 2rem;
             border-radius: 10px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
             transition: all 0.3s;
             text-align: center;
         }
 
         .service-card:hover {
             transform: translateY(-10px);
-            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
         }
 
         .service-icon {
@@ -325,13 +311,13 @@
 
         .info-item {
             padding: 1.5rem;
-            background: rgba(255,255,255,0.1);
+            background: rgba(255, 255, 255, 0.1);
             border-radius: 10px;
             transition: all 0.3s;
         }
 
         .info-item:hover {
-            background: rgba(255,255,255,0.2);
+            background: rgba(255, 255, 255, 0.2);
             transform: translateY(-5px);
         }
 
@@ -491,6 +477,7 @@
                 opacity: 0;
                 transform: translateY(30px);
             }
+
             to {
                 opacity: 1;
                 transform: translateY(0);
@@ -531,19 +518,42 @@
                 font-size: 1.2rem;
             }
         }
+        .whatsapp-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.whatsapp-buttons .submit-btn {
+    margin-bottom: 0;
+}
+
+.whatsapp-info {
+    text-align: center;
+    margin-top: 1rem;
+    color: #555;
+    font-size: 0.9rem;
+    font-style: italic;
+}
     </style>
 </head>
+
 <body>
     <!-- Header -->
     <header>
         <nav>
-            <div class="logo">
-                <div class="logo-icon"></div>
-                <div>
-                    <h1>IBADAT</h1>
-                    <p>Umrah & Zayarat Group</p>
-                </div>
-            </div>
+         <div class="logo">
+    <img
+      src="https://kabarbaik.co/wp-content/uploads/2025/06/KAKBAH-ILUSTRASI.jpg" 
+      alt="IBADAT Logo" 
+      class="logo-img">
+    <div>
+        <h1>IBADAT</h1>
+        <p>Umrah & Zayarat Group</p>
+    </div>
+</div>
+
             <div class="menu-toggle" onclick="toggleMenu()">
                 <span></span>
                 <span></span>
@@ -594,8 +604,12 @@
         <div class="about-content">
             <h2>About IBADAT</h2>
             <h3>Journey with Faith, Travel with Trust</h3>
-            <p>IBADAT - Umrah & Zayarat Group (SMC Pvt Ltd) is your premier travel partner, specializing in religious tourism and comprehensive travel solutions. As an authorized Umrah Agreement Holder (REG # 0316441), we take pride in facilitating spiritual journeys with utmost care and professionalism.</p>
-            <p>With years of experience in the travel industry, we offer personalized services that cater to your every need, from air ticketing to hotel bookings, visa consultancy to complete tour packages. Our commitment is to make your journey memorable, comfortable, and spiritually fulfilling.</p>
+            <p>IBADAT - Umrah & Zayarat Group (SMC Pvt Ltd) is your premier travel partner, specializing in religious
+                tourism and comprehensive travel solutions. As an authorized Umrah Agreement Holder (REG # 0316441), we
+                take pride in facilitating spiritual journeys with utmost care and professionalism.</p>
+            <p>With years of experience in the travel industry, we offer personalized services that cater to your every
+                need, from air ticketing to hotel bookings, visa consultancy to complete tour packages. Our commitment
+                is to make your journey memorable, comfortable, and spiritually fulfilling.</p>
         </div>
         <div class="about-image">
             <div class="about-image-icon">✈️</div>
@@ -612,22 +626,26 @@
                 <div class="service-card">
                     <div class="service-icon">🕋</div>
                     <h3>Umrah Packages</h3>
-                    <p>Comprehensive Umrah packages with comfortable accommodation, transportation, and guided tours to make your pilgrimage spiritually enriching.</p>
+                    <p>Comprehensive Umrah packages with comfortable accommodation, transportation, and guided tours to
+                        make your pilgrimage spiritually enriching.</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">✈️</div>
                     <h3>Air Ticketing</h3>
-                    <p>Best rates on domestic and international flights with trusted airlines including Airblue, Saudia, and PIA.</p>
+                    <p>Best rates on domestic and international flights with trusted airlines including Airblue, Saudia,
+                        and PIA.</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">🗺️</div>
                     <h3>Zayarat Tours</h3>
-                    <p>Organized tours to sacred sites with expert guides ensuring a meaningful and comfortable spiritual experience.</p>
+                    <p>Organized tours to sacred sites with expert guides ensuring a meaningful and comfortable
+                        spiritual experience.</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">🌍</div>
                     <h3>Tourism</h3>
-                    <p>Domestic and international tour packages tailored to your preferences, budget, and travel style.</p>
+                    <p>Domestic and international tour packages tailored to your preferences, budget, and travel style.
+                    </p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">🏨</div>
@@ -637,7 +655,8 @@
                 <div class="service-card">
                     <div class="service-icon">📋</div>
                     <h3>Visa Consultancy</h3>
-                    <p>Expert visa assistance and consultation services for all countries with complete documentation support.</p>
+                    <p>Expert visa assistance and consultation services for all countries with complete documentation
+                        support.</p>
                 </div>
             </div>
         </div>
@@ -667,36 +686,52 @@
             </div>
         </div>
     </section>
-
     <!-- Contact Section -->
     <section class="contact-section" id="contact">
         <h2>Get In Touch</h2>
         <div class="contact-grid">
+            <!-- Form -->
             <div class="contact-form">
-                <form onsubmit="handleSubmit(event)">
+                <form id="contactForm">
                     <div class="form-group">
                         <label>Your Name</label>
-                        <input type="text" required placeholder="Enter your name">
+                        <input type="text" id="name" required placeholder="Enter your name">
                     </div>
                     <div class="form-group">
                         <label>Phone Number</label>
-                        <input type="tel" required placeholder="Enter your phone number">
+                        <input type="tel" id="phone" required placeholder="Enter your phone number">
                     </div>
                     <div class="form-group">
                         <label>Email (Optional)</label>
-                        <input type="email" placeholder="Enter your email">
+                        <input type="email" id="email" placeholder="Enter your email">
                     </div>
                     <div class="form-group">
                         <label>Message</label>
-                        <textarea required placeholder="How can we help you?"></textarea>
+                        <textarea id="message" required placeholder="How can we help you?"></textarea>
                     </div>
-                    <button type="submit" class="submit-btn">Send Message</button>
+
+                    <div class="whatsapp-buttons">
+                        <button type="button" class="submit-btn" onclick="sendToWhatsApp('923219461289')">
+                            📱 Send to 0321-9461289
+                        </button>
+                        <button type="button" class="submit-btn" onclick="sendToWhatsApp('923710212573')">
+                            📱 Send to 0371-0212573
+                        </button>
+                        <button type="button" class="submit-btn" onclick="sendToWhatsApp('923032749818')">
+                            📱 Send to 0303-2749818
+                        </button>
+                    </div>
+                    <div class="whatsapp-info">
+                        💡 Click any number to send your message via WhatsApp
+                    </div>
                 </form>
             </div>
+
+            <!-- Contact Info -->
             <div class="contact-info">
                 <div class="contact-item">
                     <h3>📞 Phone Numbers</h3>
-                    <p>0371-0212573<br>0321-9461259<br>0303-2749815</p>
+                    <p>0321-9461289<br>0371-0212573<br>0303-2749818</p>
                 </div>
                 <div class="contact-item">
                     <h3>📍 Office Address</h3>
@@ -709,13 +744,12 @@
             </div>
         </div>
     </section>
-
-    <!-- Footer -->
     <footer>
         <div class="footer-content">
             <div class="footer-section">
                 <h3>IBADAT Travel</h3>
-                <p>Your trusted partner for Umrah, Zayarat, and all travel needs. Licensed and authorized to serve you better.</p>
+                <p>Your trusted partner for Umrah, Zayarat, and all travel needs. Licensed and authorized to serve you
+                    better.</p>
                 <p style="margin-top: 1rem;"><strong>REG # 0316441</strong></p>
             </div>
             <div class="footer-section">
@@ -747,65 +781,53 @@
         </div>
     </footer>
 
+
     <script>
-        // Slider functionality
+        // Slider, menu, smooth scroll ... (keep as before)
+        // Slider
         let currentSlide = 0;
         const slides = document.querySelectorAll('.slide');
-
-        function showSlide(n) {
-            slides.forEach(slide => slide.classList.remove('active'));
-            currentSlide = (n + slides.length) % slides.length;
-            slides[currentSlide].classList.add('active');
-        }
-
-        function nextSlide() {
-            showSlide(currentSlide + 1);
-        }
-
-        setInterval(nextSlide, 5000);
+        function showSlide(n) { slides.forEach(s => s.classList.remove('active')); currentSlide = (n + slides.length) % slides.length; slides[currentSlide].classList.add('active'); }
+        setInterval(() => showSlide(currentSlide + 1), 5000);
 
         // Menu toggle
-        function toggleMenu() {
-            const menu = document.getElementById('navMenu');
-            menu.classList.toggle('active');
-        }
+        function toggleMenu() { document.getElementById('navMenu').classList.toggle('active'); }
 
-        // Smooth scrolling
+        // Smooth scroll
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
                 const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                    document.getElementById('navMenu').classList.remove('active');
-                }
+                if (target) { target.scrollIntoView({ behavior: 'smooth', block: 'start' }); document.getElementById('navMenu').classList.remove('active'); }
             });
         });
+        // --- Form input restrictions ---
+        function sendToWhatsApp(number) {
+            const name = document.getElementById('name').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
 
-        // Form submission
-        function handleSubmit(e) {
-            e.preventDefault();
-            alert('Thank you for your message! We will contact you soon.');
-            e.target.reset();
+            if (!name || !phone || !message) {
+                alert('Please fill Name, Phone & Message');
+                return;
+            }
+
+            if (!/^[A-Za-z\s]+$/.test(name)) {
+                alert('Name should contain only letters');
+                return;
+            }
+
+            if (!/^[0-9+\-\s()]+$/.test(phone)) {
+                alert('Phone number should contain only numbers');
+                return;
+            }
+
+            const whatsappMessage = `*New Inquiry from Website*%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Phone:* ${encodeURIComponent(phone)}%0A*Email:* ${encodeURIComponent(email || 'Not provided')}%0A%0A*Message:*%0A${encodeURIComponent(message)}`;
+
+            window.open(`https://wa.me/${number}?text=${whatsappMessage}`, '_blank');
         }
-
-        // Scroll animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -100px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.animation = 'fadeInUp 0.8s ease-out';
-                }
-            });
-        }, observerOptions);
-
-        document.querySelectorAll('.service-card, .contact-item, .info-item').forEach(el => {
-            observer.observe(el);
-        });
     </script>
 </body>
+
 </html>
