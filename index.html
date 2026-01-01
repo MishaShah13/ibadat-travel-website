@@ -724,6 +724,9 @@
                     <div class="whatsapp-info">
                         💡 Click any number to send your message via WhatsApp
                     </div>
+                    <div id="desktop-note" style="display:none; color:#d97706; margin-top:10px;">
+    ⚠️ On desktop, WhatsApp Web may not open the chat automatically. Best experience is on mobile.
+</div>
                 </form>
             </div>
 
@@ -822,12 +825,19 @@
                 alert('Phone number should contain only numbers');
                 return;
             }
+ // Construct the message
+    let whatsappMessage = `*New Inquiry from Website*\n\n`;
+    whatsappMessage += `*Name:* ${name}\n`;
+    whatsappMessage += `*Phone:* ${phone}\n`;
+    whatsappMessage += `*Email:* ${email || 'Not provided'}\n\n`;
+    whatsappMessage += `*Message:*\n${message}`;
 
-            const whatsappMessage = `*New Inquiry from Website*%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Phone:* ${encodeURIComponent(phone)}%0A*Email:* ${encodeURIComponent(email || 'Not provided')}%0A%0A*Message:*%0A${encodeURIComponent(message)}`;
+    // Encode the message for URL
+    const encodedMessage = encodeURIComponent(whatsappMessage);
 
-            window.open(`https://wa.me/${number}?text=${whatsappMessage}`, '_blank');
-        }
+    // Open WhatsApp chat with pre-filled message
+    window.open(`https://wa.me/${number}?text=${encodedMessage}`, '_blank');
+}
     </script>
 </body>
-
 </html>
